@@ -4,6 +4,15 @@ Juego 3D de mundo abierto en el navegador, sobre el mapa de Bucaramanga y Florid
 
 **Jugar:** https://kandresdiaz.github.io/culona-city-3d/
 
+## Qué se puede hacer
+
+- Comprar 10 motos y 7 carros en el concesionario El Rines.
+- Cambiar de personaje, ropa y accesorios en el vestuario.
+- Trabajar en 7 rebusques: tamales, tinto, obleas, hormigas culonas, mercados, perros y reciclaje.
+- Hacer 6 retos sin pelear: paracaídas, parapente, balineras, contrarreloj, saltos en moto y la gata del palo.
+- Escapar de la policía, que trae más patrullas por estrella y helicóptero desde la cuarta.
+- Volar el jet Cucarrón Negro.
+
 ## Controles
 
 | Tecla | Qué hace |
@@ -12,8 +21,8 @@ Juego 3D de mundo abierto en el navegador, sobre el mapa de Bucaramanga y Florid
 | Shift | Ir más rápido |
 | E | Subir o bajar del carro, entrar, comprar, hablar, leer placas |
 | F | Volverte hormiga y volar, o volver a humano |
-| Q | Sacar la moto |
-| C | Celular |
+| Q | Sacar tu moto o carro |
+| C | Celular: garaje, vestuario, rebusques y retos |
 | R | Fumar |
 | T | Cambiar clima y hora |
 | M | Agrandar el mapa |
