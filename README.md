@@ -13,11 +13,21 @@ Juego 3D de mundo abierto en el navegador, sobre el mapa de Bucaramanga y Florid
 | E | Subir o bajar del carro, entrar, comprar, hablar, leer placas |
 | F | Volverte hormiga y volar, o volver a humano |
 | Q | Sacar la moto |
+| C | Celular |
+| R | Fumar |
+| T | Cambiar clima y hora |
 | M | Agrandar el mapa |
 | G | Quitar o poner sombras |
 | H | Pausa y ayuda |
 
-En celular: arrastra el dedo para moverte y usa los botones amarillos.
+### En el teléfono
+
+- Mitad izquierda: arrastra para moverte. Mitad derecha: arrastra para mirar.
+- En moto o carro: Acelerar, Turbo y Frenar. Giras con la palanca.
+- El botón amarillo del centro sale cuando puedes entrar, comprar, hablar o subirte.
+- Más: fumar, clima, sombras y pantalla completa.
+
+Juego de humor para mayores de 18 años. Los personajes, las ollas y los productos son inventados.
 
 ## Datos
 
